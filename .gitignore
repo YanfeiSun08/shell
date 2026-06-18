@@ -1,0 +1,19 @@
+# ide
+.vscode/
+.idea/
+
+# git
+.gitmessage
+
+# 日志文件
+log/
+
+# 临时文件
+tmp/
+temp/
+
+
+# 构建目录
+build/
+output/
+out/
